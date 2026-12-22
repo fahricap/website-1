@@ -166,7 +166,7 @@ const companies: Company[] = [
       'Oreon IT is a London platform engineering and DevOps consultancy. They design and run ' +
       'Crossplane control planes on Kubernetes, with compositions for AWS, Google Cloud and Azure ' +
       'resources, delivered through GitOps.',
-    learnMoreUrl: 'https://www.oreonit.com/platform-engineering-consulting-services/',
+    learnMoreUrl: 'https://www.oreonit.com/platform-engineering-consulting-services/#crossplane',
     githubUrl: 'https://github.com/oreondev',
   },
 ];
